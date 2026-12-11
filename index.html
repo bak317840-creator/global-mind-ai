@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العقل العالمي | Global Mind</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: white;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 35px 15px;
+      background: #102b49;
+      border-bottom: 2px solid #21c6d5;
+    }
+    .logo { font-size: 55px; }
+    h1 { color: #51d9e6; margin: 10px; }
+    main {
+      max-width: 650px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    .welcome {
+      text-align: center;
+      line-height: 1.9;
+      color: #d4e5f5;
+    }
+    .chat {
+      background: #10233a;
+      padding: 18px;
+      border-radius: 15px;
+      margin-top: 25px;
+      border: 1px solid #24516d;
+    }
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #398baf;
+      background: #071426;
+      color: white;
+      font-size: 16px;
+      resize: vertical;
+    }
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 14px;
+      border: 0;
+      border-radius: 10px;
+      background: #16a9bd;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+    }
+    #answer {
+      white-space: pre-wrap;
+      line-height: 1.8;
+      margin-top: 18px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #91adbf;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🌍</div>
+    <h1>العقل العالمي</h1>
+    <p>GLOBAL MIND</p>
+    <p>المعرفة للجميع، والذكاء لخدمة البشرية</p>
+  </header>
+
+  <main>
+    <div class="welcome">
+      <h2>مرحباً بك في العقل العالمي</h2>
+      <p>مساحة جديدة للتعلم والإبداع وخدمة الإنسانية.</p>
+    </div>
+
+    <div class="chat">
+      <h3>💬 مساحة الأسئلة</h3>
+      <textarea id="question" placeholder="اكتب سؤالك هنا..."></textarea>
+      <button onclick="ask()">إرسال السؤال</button>
+      <div id="answer"></div>
+    </div>
+  </main>
+
+  <footer>
+    GLOBAL MIND © 2026
+    <p>مشروع مفتوح لخدمة البشرية</p>
+  </footer>
+
+  <script>
+    function ask() {
+      const q = document.getElementById("question").value.trim();
+      const answer = document.getElementById("answer");
+      if (!q) {
+        answer.textContent = "اكتب سؤالك أولاً.";
+        return;
+      }
+      answer.textContent =
+        "شكراً لسؤالك! هذه نسخة تجريبية من العقل العالمي. لم يتم ربط محرك الذكاء الاصطناعي بعد.";
+    }
+  </script>
+</body>
+</html>
